@@ -1,0 +1,12 @@
+names:
+- reading
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: elec-t9gno
+  url: https://universe.roboflow.com/meterreading-ltv0h/elec-t9gno/dataset/1
+  version: 1
+  workspace: meterreading-ltv0h
+test: ../test/images
+train: ../train/images
+val: ../valid/images
